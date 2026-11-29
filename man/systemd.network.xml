@@ -4568,12 +4568,13 @@ ServerAddress=192.168.0.1/24</programlisting>
         <term><varname>MTUBytes=</varname></term>
         <listitem>
           <para>Specifies the size of the router advertisement MTU or one of the special
-          value <literal>auto</literal>. When suffixed with K, M, or G, the specified
-          size is parsed as Kilobytes, Megabytes, or Gigabytes, respectively, to the base of 1024.
-          When <literal>auto</literal>, is specified the MTU of the link is automatically taken as
-          router advertisement MTU. Defaults to <literal>auto</literal>.</para>
+          values <literal>auto</literal> or <literal>off</literal>. When suffixed with K, M, or G,
+          the specified size is parsed as Kilobytes, Megabytes, or Gigabytes, respectively, to the
+          base of 1024. When <literal>auto</literal> is specified the MTU of the link is
+          automatically taken as router advertisement MTU. When <literal>off</liteal> is specified
+          the MTU is not advertised. Defaults to <literal>auto</literal>.</para>
 
-          <xi:include href="version-info.xml" xpointer="v261"/>
+          <xi:include href="version-info.xml" xpointer="v264"/>
         </listitem>
       </varlistentry>
 
